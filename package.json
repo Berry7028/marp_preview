@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "build:marp-renderer": "esbuild script/marp-renderer-entry.js --bundle --format=iife --global-name=MarpPreviewRendererBundle --platform=browser --outfile=Resources/marp-renderer.js"
+  },
+  "dependencies": {
+    "@marp-team/marp-core": "^4.3.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0"
+  }
+}
